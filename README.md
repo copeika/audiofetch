@@ -6,11 +6,19 @@ ffmpeg for format conversion.
 
 ## Install
 
+The package is not on PyPI yet. Install the wheel from the latest
+[release](https://github.com/copeika/audiofetch/releases), or build from
+source:
+
+    uv tool install ./audiofetch-0.1.0-py3-none-any.whl
+
+    git clone https://github.com/copeika/audiofetch
+    cd audiofetch
+    uv tool install .
+
+Once published to PyPI, installation will be:
+
     uv tool install audiofetch
-
-or
-
-    pipx install audiofetch
 
 Python 3.10 or newer. Install ffmpeg if you need format conversion:
 
